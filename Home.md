@@ -3,5 +3,5 @@
 Here you will find answers to common questions about configuring and using Radeon ReLive VR. Please check this Wiki before posting questions or logging issues as your question or problem might have been answered or resolved already.
 
 ## Contents
-[Setting up ReLive VR](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Setting-up-ReLive-VR)
-[Controller Emulation](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR)
+* [Setting up ReLive VR](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Setting-up-ReLive-VR)
+* [Controller Emulation](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR)
