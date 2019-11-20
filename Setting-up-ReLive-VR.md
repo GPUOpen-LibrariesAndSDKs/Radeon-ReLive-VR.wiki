@@ -37,3 +37,10 @@ To change the headset being emulated, follow these simple steps:
 - In the "*Application*" section find the line that reads `"HeadsetProfile" : "HTC Vive",` and change "*HTC Vive*" to "*Oculus Rift CV1*", preserving case and spaces. Save the file and restart SteamVR. **Note:** this functionality is available in Adrenalin driver version 19.6.2 or newer only.
 
 [Read more about headset and controller emulation](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR)
+
+## Configure the WiFi Connection
+You will need a Wireless-AC 5GHz router with a Gigabit Ethernet LAN port to use ReLive VR. Wireless-N or 100Mbps Ethernet **do not** provide enough throughput for good wireless VR experience.
+- Connect the PC to the LAN port of your 5GHz router with an Ethernet cable (Cat-6 is recommended).
+- Configure your headset/phone to connect to the 5GHz SSID of your router. AC routers broadcast at least two (sometimes more) distinct SSIDs - one for the 2.4GHz band and one (or more) for the 5GHz one. The 5GHz SSIDs are usually denoted by the '5', '5G' or 'AC' suffix in the default name.
+
+For advanced network configuration please visit the [Advanced Network Setup Wiki page](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Network-Setup)
