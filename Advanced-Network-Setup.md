@@ -13,3 +13,5 @@ If you have to chain-connect your routers (WAN port of the secondary router to t
 **Do not use range extenders for wireless VR**.
 
 ### Using ReLive VR without a router
+Windows 10 can turn your WiFi card into a wireless hotspot. [This page](https://www.wikihow.com/Create-a-Hotspot-in-Windows-10) explains how to enable it on your PC. Make sure that your hotspot operates at 5GHz to be used with ReLive VR. Once enabled, you can connect your headset to the hotspot's SSID just like you would connect it to a router.
+While Windows supports this mode and it works well in many cases, your mileage will vary, depending on the WiFi card in your PC, network drivers, version of Windows and other factors. We do not recommend using a hotspot instead of a dedicated router at this point. 
