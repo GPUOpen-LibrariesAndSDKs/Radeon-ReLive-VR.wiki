@@ -1,0 +1,15 @@
+# Advanced Network Setup
+### Configuring the network with multiple routers
+In some cases your network may include several routers. It is important to ensure that the PC running SteamVR and the headset get their IP addresses on the same subnet. The headset will not be able to find the PC when this condition is not met.
+The simplest way to configure multiple routers is as follows:
+* Configure each router to have a unique IP address on the same subnet outside the DHCP-assigned range. For example, you can configure your main router (the one connected to the Internet) to have the address 192.168.0.1/255.255.255.0 and the second router to have the address 192.168.0.2/255.255.255.0, the third router to to have the address 192.168.0.3/255.255.255.0 and so on.
+* Disable DHCP server in all routers except the main one, or configure them for non-overlapping ranges of the same subnet, excluding the addresses of the routers themselves. For example, the DHCP server of the main router would assign IP addresses in the range of 192.168.0.10-192.168.0.29/255.255.255.0, while the second router would assign IP addresses in the range of 192.168.0.30-192.168.0.49/255.255.255.0 and so on.
+* Connect all routers together using LAN (not WAN/Internet) ports. If your secondary routers support bridge mode, you could utilize it instead and essentially turn their WAN ports into extra LAN ports.
+* Connect the PC to any LAN port of any router.
+* Connect the headset to the SSID providing the strongest signal with the least interference (this would usually be the router closest to your play area)
+
+If you have to chain-connect your routers (WAN port of the secondary router to the LAN port of the primary router with the secondary router configured for NAT) for any reason, ensure that the PC and headset are connected to the same router.
+
+**Do not use range extenders for wireless VR**.
+
+### Using ReLive VR without a router
