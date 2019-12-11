@@ -5,8 +5,9 @@ Radeon ReLive VR comes as part of the Radeon graphics driver package. No separat
 - Start Radeon Settings.
 
 ### For Adrenalin 2020 Edition (19.12.2) follow these steps:
-- Click on the *Settings* icon (little gear in the top right corner of the Radeon Settings window) and navigate to the *Devices* tab.
-- Flip the *SteamVR Integration* switch to Enabled.
+- Click on the *Settings* icon (little gear in the top right corner of the Radeon Settings window) and navigate to the *General* tab and scroll down to the *VR Streaming* section.
+- Flip the *SteamVR Integration* switch to *Enabled*.
+- Select which type of headset you want to emulate from the *VR Headset Emulation* drop-down box. For Oculus Quest we recommend emulating Oculus Rift S or Oculus CV1. For HTC Vive Focus Plus, Vive Focus, Oculus Go and Gear VR emulation of HTC Vive or Vive Pro is recommended. You can also configure device emulation manually by editing the _settings.json_ file as described in this [Wiki page](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR).
 - Start SteamVR.
 - Perform Room Setup for Standing Experience in SteamVR. When prompted to calibrate the floor, enter your height in either centimeters or inches (170cm or 67" works well for most people).
 
@@ -14,6 +15,7 @@ Radeon ReLive VR comes as part of the Radeon graphics driver package. No separat
 - Click on the *ReLive* tab at the bottom of the Radeon Settings window and toggle the *ReLive* switch ON.
 - Install ReLive if prompted.
 - Click on the *Game & VR Streaming* tab in Radeon Settings and toggle the *SteamVR Integration* switch ON.
+- Configure headset emulation by editing the _settings.json_ file as described in this [Wiki page](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR).
 - Start SteamVR.
 - Perform Room Setup for Standing Experience in SteamVR. When prompted to calibrate the floor, enter your height in either centimeters or inches (170cm or 67" works well for most people).
 
@@ -39,10 +41,9 @@ Radeon ReLive VR comes as part of the Radeon graphics driver package. No separat
 
 ## Configure the PC for Oculus Quest
 Radeon ReLive VR emulates a wired headset, making VR applications think that they are working with HTC Vive, HTC Vive Pro or Oculus Rift and the corresponding controllers. While GearVR and Oculus Go come with a single 3DoF (degrees of freedom) hand controller that are best emulated as Vive controllers, Oculus Quest is shipped with two 6DoF controllers that resemble the Oculus Touch controllers very closely. Therefore, we recommend to configure your PC to emulate Oculus Rift for Quest and Vive or Vive Pro for Go and GearVR. By default ReLive VR will emulate the HTC Vive headset.
-To change the headset being emulated, follow these simple steps:
-- Open Windows Explorer, type `cmd` and press *Enter* in the address bar. Once the command prompt window opens, type the following command `echo %LOCALAPPDATA%` and hit *Enter*. It will print the path to your local user data folder - take a note of it. 
-- In Windows Explorer, click on the *View* tab and check the *Hidden items* checkbox. Navigate to the folder you noted in the previous step, find the *AMD\OpenVR\settings* folder and right-click on the *settings.json* file inside (if the folder or the file isn't there, just enable *SteamVR Integration* in Radeon Settings and start SteamVR). Select *Open with* from the menu and open the file with *Notepad*.
-- In the "*Application*" section find the line that reads `"HeadsetProfile" : "HTC Vive",` and change "*HTC Vive*" to "*Oculus Rift CV1*", preserving case and spaces. Save the file and restart SteamVR. **Note:** this functionality is available in Adrenalin driver version 19.6.2 or newer only.
+To change the headset being emulated, follow the steps outlined in this [Wiki page](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR).
+
+**Note:** this functionality is available in Adrenalin driver version 19.6.2 or newer only.
 
 [Read more about headset and controller emulation](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR)
 
