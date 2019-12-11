@@ -6,3 +6,4 @@ Here you will find answers to common questions about configuring and using Radeo
 * [Setting up ReLive VR](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Setting-up-ReLive-VR)
 * [Controller Emulation in ReLive VR](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Controller-Emulation-in-ReLive-VR)
 * [Advanced Network Setup](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Network-Setup)
+* [Configuring Foveated Scaling](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Foveated-Scaling-in-ReLive-VR)
