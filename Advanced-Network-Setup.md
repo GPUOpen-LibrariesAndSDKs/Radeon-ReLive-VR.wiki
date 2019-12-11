@@ -15,3 +15,16 @@ If you have to chain-connect your routers (WAN port of the secondary router to t
 ### Using ReLive VR without a router
 Windows 10 can turn your WiFi card into a wireless hotspot. [This page](https://www.wikihow.com/Create-a-Hotspot-in-Windows-10) explains how to enable it on your PC. Make sure that your hotspot operates at 5GHz to be used with ReLive VR. Once enabled, you can connect your headset to the hotspot's SSID just like you would connect it to a router.
 While Windows supports this mode and it works well in many cases, your mileage will vary, depending on the WiFi card in your PC, network drivers, version of Windows and other factors. We do not recommend using a hotspot instead of a dedicated router at this point. 
+
+### Pairing a headset with the specific PC
+When you have multiple PCs running ReLive VR on the same IP subnet, the headset would randomly connect to any PC that responds to its connection request. In this case you might want to pair each headset with a specific PC, so that they connect in a deterministic fashion. This is typically the case in an office or gaming cafe environment. Starting with the Adrenalin 2020 Edition of the graphics driver, you can pair a headset to each PC. Once pairing is performed, the PC would accept connection requests from the paired headsets only. Any number of headsets can be paired with any number of PCs.
+
+To pair a headset, follow these steps:
+1. Start SteamVR on **one PC only**.
+2. Open Radeon Settings, click on the *Settings* icon and navigate to the *Devices* tab.
+3. Switch the *Accept All Connections* switch to *Disabled*. The *Link a Device* button will appear above.
+4. Click on the *Link a Device* button
+5. Put on a headset and start the ReLive VR app on it if it's not running already. Let it connect to the PC.
+6. To pair multiple headsets with the same PC, repeat steps 4 and 5 above. Note that a single PC can only stream to one headset at a time.
+
+Repeat steps 1-6 for every PC connected to the same IP subnet.
