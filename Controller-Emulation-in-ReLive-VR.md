@@ -3,11 +3,18 @@ Currently ReLive VR can emulate the following headsets:
 * HTC Vive
 * HTC Vive Pro
 * Oculus Rift CV1
+* Oculus Rift S
+
 Headset emulation determines the look and the behavior of hand controllers in VR applications.
-You can configure which headset is being emulated by editing the `HeadsetProfile` variable in the `Application` section of the _settings.json_ file:
+
+Starting with the Adrenalin 2020 driver you can configure which headset you want to emulate from Radeon Settings. Navigate to the *VR Streaming* section of the *General* tab of the *Settings* page and simply select the headset type you want to emulate from the *VR Headset Emulation* drop-down box.
+
+You can also configure which headset is being emulated manually by editing the `HeadsetProfile` variable in the `Application` section of the _settings.json_ file:
 * `"HeadsetProfile" : "HTC Vive"` - for HTC Vive emulation
 * `"HeadsetProfile" : "HTC Vive Pro"` - for HTC Vive Pro emulation
-* `"HeadsetProfile" : "Oculus Rift CV1"` - for Oculus Rift emulation
+* `"HeadsetProfile" : "Oculus Rift CV1"` - for Oculus Rift CV1 emulation
+* `"HeadsetProfile" : "Oculus Rift S"` - for Oculus Rift S emulation
+
 Once you've changed the headset profile, save the _settings.json_ file and restart SteamVR. Controllers will appear and operate according to the value set.
 
 Typically you would want to emulate HTC Vive or Vive Pro with controllers that have trackpads (like the HTC Vive Focus Plus 6DoF controllers or all 3DoF controllers like HTC Vive Focus, GearVR/Oculus Go and Daydream) and emulate Oculus Rift for controllers with joysticks and A, B, X, Y buttons (Oculus Quest). There might be cases however, when you want to emulate Vive/Vive Pro with Oculus Quest and vice versa. This might be useful, for example, if the application does not support the desired type of controllers (as it would be with Oculus-only games injected with Revive played with Oculus Go, HTC or Daydream). There are also games that support both Vive and Rift, but default to the native Oculus API when they detect an Oculus device - this would result in controllers not functioning at all.
