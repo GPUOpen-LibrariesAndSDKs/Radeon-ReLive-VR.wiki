@@ -1,3 +1,5 @@
+## Choosing Which Headset to Emulate
+
 Streaming to standalone headsets like Oculus Quest or HTC Vive Focus Plus is not part of OpenVR's default functionality. ReLive VR emulates one of the supported wired headsets, such as HTC Vive, HTC Vive Pro or Oculus Rift. VR applications running in the OpenVR environment think that they are displaying to one of these headsets and decide how to render and handle controllers based on the headset type they see. Some applications use the default render models provided by OpenVR, while others supply their own - this is why controllers may look slightly differently in different applications.
 Currently ReLive VR can emulate the following headsets:
 * HTC Vive
@@ -41,3 +43,6 @@ Daydream controller uses the following mappings:
 * Click on the top of the trackpad emulates the _Trigger_ button of the Vive controller
 * Short press on the _App_ button maps to the _Application_ menu button of the Vive controller
 * Long press on the _App_ button maps to the _System_ menu button of the Vive controller
+
+## Using Third-Party Controllers (gamepads, steering wheels and alike)
+Most games and professional application require two 6DoF controllers to operate properly, which limits the use of headsets with 3DoF controllers. Also some users might prefer the Xbox style gamepad to 6DoF controllers when playing certain type of games (car racing is a good example, since holding a single gamepad with both hands resembles holding the steering wheel more closely). Some games might exhibit unpridictable or incorrect behavior when both 6DoF controllers and a gamepad-like controller are detected at the same time. You can disable your headset controllers by setting the *Use Third-Party Controller* to *Enabled* in the *VR Streaming* section of the *General* tab in Radeon Settings. Restart SteamVR after changing this setting. 
