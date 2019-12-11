@@ -3,6 +3,14 @@
 Radeon ReLive VR comes as part of the Radeon graphics driver package. No separate installation is required.
 - Ensure that Steam and SteamVR are installed on the PC.
 - Start Radeon Settings.
+
+### For Adrenalin 2020 Edition (19.12.2) follow these steps:
+- Click on the *Settings* icon (little gear in the top right corner of the Radeon Settings window) and navigate to the *Devices* tab.
+- Flip the *SteamVR Integration* switch to Enabled.
+- Start SteamVR.
+- Perform Room Setup for Standing Experience in SteamVR. When prompted to calibrate the floor, enter your height in either centimeters or inches (170cm or 67" works well for most people).
+
+### For driver versions prior to Adrenalin 2020 Edition and for Radeon Pro driver follow these steps:
 - Click on the *ReLive* tab at the bottom of the Radeon Settings window and toggle the *ReLive* switch ON.
 - Install ReLive if prompted.
 - Click on the *Game & VR Streaming* tab in Radeon Settings and toggle the *SteamVR Integration* switch ON.
