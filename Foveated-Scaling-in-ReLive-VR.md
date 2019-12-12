@@ -4,7 +4,7 @@ Starting with Adrenalin 2020 Edition driver, ReLive VR supports foveated scaling
 
 Older versions of the client app do not support this feature and will fall back to linear scaling. 
 
-This feature can be turned on or off using the `NonLinearScale` parameter in the `Display` section of the settings.json file. Render and encoder resolutions also need to be adjusted for best results.
+This feature can be turned on or off by setting the `NonLinearScale` parameter in the `Display` section of the settings.json file to *true* or *false*. Encoder resolutions also need to be adjusted for best results.
 
 It works by rendering the image at a higher resolution and non-linearly scaling it down to a lower resolution before sending it across the network, preserving more pixels in the center of the frame, while reducing resolution at the periphery of the field of view.
 
@@ -14,8 +14,8 @@ For Radeon 5700 cards the following settings are recommended:
         "NonLinearScale" : true,
 	"EncoderResolution" : 
 	{
-		"height" : 1600,
-		"width" : 1600
+		"height" : 1440,
+		"width" : 1440
 	},
 	"EyeResolution" : 
 	{
@@ -32,12 +32,7 @@ For Radeon Vega 64, Radeon Vega 56, Radeon VII, Radeon Pro WX9100 and Radeon Pro
 	{
 		"height" : 1280,
 		"width" : 1280
-	},
-	"EyeResolution" : 
-	{
-		"height" : 1600,
-		"width" : 1600
-	},
+	}
 }`
 
 For Radeon RX590/580/570/480/470 cards the following settings are recommended:
