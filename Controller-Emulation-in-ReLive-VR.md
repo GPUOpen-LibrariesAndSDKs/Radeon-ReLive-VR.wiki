@@ -9,7 +9,7 @@ Currently ReLive VR can emulate the following headsets:
 
 Headset emulation determines the look and the behavior of hand controllers in VR applications.
 
-Starting with the Adrenalin 2020 driver you can configure which headset you want to emulate from Radeon Settings. Navigate to the *VR Streaming* section of the *General* tab of the *Settings* page and simply select the headset type you want to emulate from the *VR Headset Emulation* drop-down box.
+Starting with the Adrenalin 2020 driver you can configure which headset you want to emulate from Radeon Settings. Navigate to the *VR Streaming* section of the *General* tab of the *Settings* page and simply select the headset type you want to emulate from the *VR Headset Emulation* drop-down box. Alternatively you can select which headset to emulate from the _Headset_ page of the [Web browser-based UI](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Configuration-Using-a-Web-Browser)) 
 
 You can also configure which headset is being emulated manually by editing the `HeadsetProfile` variable in the `Application` section of the _settings.json_ file:
 * `"HeadsetProfile" : "HTC Vive"` - for HTC Vive emulation
