@@ -28,3 +28,16 @@ To pair a headset, follow these steps:
 6. To pair multiple headsets with the same PC, repeat steps 4 and 5 above. Note that a single PC can only stream to one headset at a time.
 
 Repeat steps 1-6 for every PC connected to the same IP subnet.
+
+Alternatively you can pair headsets using the _Headset_ page of the [Web browser-based UI](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Configuration-Using-a-Web-Browser).
+
+### Using ReLive VR across different IP subnets
+The automatic discovery/connection mechanism uses UDP broadcasts that typically cannot cross the IP subnet boundaries. If you cannot place both the PC running ReLive VR and the headset on the same subnet, you can still configure the headset to connect to a specific PC by editing a configuration file on the headset:
+1. Configure the PC for a static IP address. You can achieve this by either configuring the PC not to use DHCP (make sure that the IP address you choose is outside of the address range assigned by the DHCP server), or, if your router supports this feature, by binding an IP address to the MAC address of your PC (refer to your router user manual for details)
+2. Connect the headset to the PC with a USB cable and enable file access on the headset when prompted. 
+3. Create a **plain ASCII** text file named _app.settings_ on your PC using your favorite text editor. Place the following code in this file: `{"Connection":{"EnableDiscovery":false, "Server":"UDP://<IP address of your PC>:1235"}}`. Replace the `<IP address of your PC>` part with the IP address assigned to your PC in step 1 above. If you are streaming over TCP instead of UDP, replace `UDP` with `TCP` as well.
+4. Open Windows Explorer on your PC and locate your headset. Depending on which headset you are using, navigate to the following directory in the Internal Storage of your headset and copy the _app.settings_ file there:
+- For all Oculus devices: `Android\data\com.amd.wirelesshmd\files`
+- For HTC Vive Focus/Focus Plus devices: `Android\data\com.amd.wirelessvive\files`
+- For all Daydream devices including Lenovo Mirage Solo: `Android\data\com.amd.wirelessgvr\files`
+5. Start the ReLive VR app on the headset. It will connect to the specified server without performing discovery. Should you wish to switch back to the automatic discovery mode, simply change the `EnableDiscovery` parameter to `true`. The URL specified in the `Server` parameter will be ignored.
