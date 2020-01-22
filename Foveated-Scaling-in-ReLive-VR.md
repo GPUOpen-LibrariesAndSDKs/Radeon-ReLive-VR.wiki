@@ -4,7 +4,7 @@ Starting with Adrenalin 2020 Edition driver, ReLive VR supports foveated scaling
 
 Older versions of the client app do not support this feature and will fall back to linear scaling. 
 
-This feature can be turned on or off by setting the `NonLinearScale` parameter in the `Display` section of the settings.json file to *true* or *false*. Encoder and rendering resolutions also need to be adjusted for best results.
+This feature can be turned on or off from the _Streaming_ page of the [Web browser-based UI](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Configuration-Using-a-Web-Browser) by selecting the appropriate value of the _Scaling_ parameter from the drop-down box on the _Streaming_ page. Alternatively you can set the `NonLinearScale` parameter in the `Display` section of the settings.json file to *true* or *false*. Encoder and rendering resolutions also need to be adjusted for best results.
 
 Foveated scaling works by rendering the image at a higher resolution and non-linearly scaling it down to a lower resolution before sending it across the network, preserving more pixels in the center of the frame, while reducing resolution at the periphery of the field of view.
 
