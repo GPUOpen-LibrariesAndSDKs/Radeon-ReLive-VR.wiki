@@ -1,0 +1,7 @@
+# Advanced Configuration Using a Web Browser
+
+Starting with Adrenalin 2020 Edition, ReLive VR can also be configured via a Web browser in addition to Radeon Settings. This functionality is disabled by default. Once enabled, you can visually configure ReLive VR both locally and remotely without the need to edit the settings.json file manually. Microsoft Edge, Google Chrome and Mozilla Firefox browsers are supported, other modern browsers might also work, but are not being tested.
+
+To enable the browser-based user interface, open the %LOCALAPPDATA%\AMD\OpenVR\settings\settings.json file in a text editor. Locate the `EnableManagementServer` variable in the `Application` section and change its value to `true`. You might also want to change the default TCP port the management server listens on from 8080 (default) to any other unused port if you are running other software that listens on TCP port 8080, such as, for example, Apache Tomcat. Save the file and reboot Windows. 
+
+Open a Web browser and navigate to `http://localhost:8080` (replace 8080 with whatever port you specified in settings.json). If accessing from a different computer/mobile device, replace `localhost` with the IP address of your PC. You can perform virtually all configuration tasks using a browser.
