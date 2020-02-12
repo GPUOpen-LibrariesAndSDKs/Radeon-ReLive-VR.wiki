@@ -1,6 +1,7 @@
 Starting with Adrenalin 2020 Edition driver, ReLive VR supports foveated scaling, which allows to reduce latency without sacrificing image quality or increase image quality without sacrificing latency. This feature is enabled by default in [Adrenalin 19.12.2](https://drivers.amd.com/drivers/win10-radeon-software-adrenalin-2020-edition-19.12.2-dec10.exe) and is compatible with the following versions of the client app:
 - Oculus (Quest, Go, Gear VR) version 1.0.19 or newer
 - HTC Vive Focus/Focus Plus version 1.0.12 or newer
+- Lenovo Mirage Solo/Daydream version 1.0.12 or newer
 
 Older versions of the client app do not support this feature and will fall back to linear scaling. 
 
