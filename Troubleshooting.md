@@ -2,6 +2,8 @@
 
 For all problems first make sure that you are running the latest Adrenalin driver and the latest ReLive VR client app.
 
+Please attach the _AMDWirelessVR.log_ file found in Steam's log directory (typically under _%ProgramFiles(x86)%\Steam\logs_) to all bug reports.
+
 ## Video-related Issues
 ### Headset cannot find the PC and continuously displays the WiFi animation
 1. Check if the ReLive VR OpenVR driver is registered with Steam. Take a note of the headset icon in SteamVR - it should be displaying the WiFi symbol when ReLive VR driver is active.
