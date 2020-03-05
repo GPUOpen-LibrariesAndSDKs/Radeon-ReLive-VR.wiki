@@ -35,7 +35,8 @@ This is not a bug, this is a feature :) This is an unfortunate artifact of strea
 1. Check that there is an output audio device such as speakers, headphones or HDMI audio is present in the system
 2. Check if the default output audio device is actually connected and active. ReLive VR might not be able to capture audio from an inactive default audio device. If your PC does not have the default audio output device, you can use any of the virtual audio cable type applications that would add a virtual audio output that ReLive VR could capture the sound from.
 3. Check if other OpenVR streaming solutions are registered with SteamVR at the same time. To do so, check the `external_drivers` array in the _%LOCALAPPDATA%\openvr\openvrpaths.vrpath_ file - you can open this file using any text editor, such as Notepad. If other OpenVR drivers capture audio in exclusive mode even when they are not in use, ReLive VR would not be able to capture desktop audio. Remove the offending driver from the list, save the file and restart SteamVR. Report the problem to the driver's vendor. 
-4. Make sure that the default output audio device is configured as Stereo (not as 5.1, 7.1, etc)
+4. Make sure that the default output audio device is configured as Stereo (not as 5.1, 7.1, etc). 
+5. Try disabling audio enhancement/virtual surround software, which often comes pre-installed on gaming laptops and brand-name desktop PCs. 
 
 ### Audio lags behind video
 Some audio delay is normal and unfortunately unavoidable. Ensure that you are using the latest Adrenalin driver and the latest ReLive VR client software as several older versions had various bugs that lead to audio delay increasing over time. To the best of our knowledge, these issues have been addressed in the latest versions.
