@@ -22,8 +22,10 @@ Please attach the _AMDWirelessVR.log_ file found in Steam's log directory (typic
 
 ### Image lags behind head movements
 1. Try rebooting the headset, the PC and the router
-2. If you are streaming over TCP, try switching to UDP. 
-3. Follow suggestions on the [Advanced Network Setup](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Network-Setup) page.
+2. Check network traffic in the Performance tab of Windows Task Manager for high network utilization by other software while not streaming to the headset (Windows Update is often the culprit). You should see next to zero traffic. If you see high network utilization, try to identify which software component is causing it. Waiting for it to complete would resolve the issue.
+3. While in Windows Task Manager, check for high utilization of other resources, such as CPU, memory and disk
+4. If you are streaming over TCP, try switching to UDP. 
+5. Follow suggestions on the [Advanced Network Setup](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Network-Setup) page.
 
 ### Image judder during linear (side-to-side, up-down and forward-backwards) movements only
 This is not a bug, this is a feature :) This is an unfortunate artifact of streaming over the network with varying latency that cannot be compensated on the headset. On the bright side, unlike with rotational motion, linear motion judder does not cause nausea.
