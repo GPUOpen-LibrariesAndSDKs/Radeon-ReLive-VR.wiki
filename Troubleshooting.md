@@ -28,8 +28,26 @@ Please attach the _AMDWirelessVR.log_ file found in Steam's log directory (typic
 4. If you are streaming over TCP, try switching to UDP. 
 5. Follow suggestions on the [Advanced Network Setup](https://github.com/GPUOpen-LibrariesAndSDKs/Radeon-ReLive-VR/wiki/Advanced-Network-Setup) page.
 
+### Headset connects, but shows very high packet loss/corrupted image/no image in the headset, but PC is showing normal headset tracking
+It is possible that your router drops large UDP datagrams. If this is the case, you would see a large number of log entries like the one below in the c:\Program Files (x86)\Steam\logs\AMDWirelessVR.log:
+
+`[FlowCtrlProtocol]    Info: Message send from gap. oldID=4 newID=6`
+
+Try the following steps:
+* open the c:\Users<your user name>\AppData\Local\AMD\OpenVR\settings\settings.json file in a text editor like Notepad. If you don't see the AppData folder, click on the View tab in Windows Explorerand check the Hidden items checkbox.
+* Scroll down towards the end of the file and there you will see a section called "Headset". It will look like this:
+"Headset" :
+{
+"DatagramSize" : 65507,
+"LogPath" : null,
+"MaxUserCount" : 1,
+"Network" : "UDP",
+"Port" : 1235
+}
+* Try reducing the DatagramSize value to some smaller number. Try to find the largest that works well with your router. Based on what we've seen with some other devices, I'd start with something like 8192. If it starts working, try doubling it. If it still works, double it again. Once it stops working, try a value in the middle between the last value that worked and the last value that didn't. If 8192 doesn't work, divide it by 2 and try the same approach. You should arrive to a working value within a few iterations. Keep in mind that you need to restart SteamVR every time you make a change to this file. You don't really need to get it too precise down to a byte, but generally speaking, the larger this number is, the better. 65507 is the absolute maximum supported.
+
 ### Image judder during linear (side-to-side, up-down and forward-backwards) movements only
-This is not a bug, this is a feature :) This is an unfortunate artifact of streaming over the network with varying latency that cannot be compensated on the headset. On the bright side, unlike with rotational motion, linear motion judder does not cause nausea.
+It's not a bug, it's a feature :) This is an unfortunate artifact of streaming over the network with varying latency that cannot be compensated on the headset. On the bright side, unlike with rotational motion, linear motion judder does not cause nausea.
 
 ## Audio-related Issues
 ### No sound from the headset
