@@ -44,7 +44,7 @@ Try the following steps:
 "Network" : "UDP",
 "Port" : 1235
 }
-* Try reducing the DatagramSize value to some smaller number. Try to find the largest that works well with your router. Based on what we've seen with some other devices, I'd start with something like 8192. If it starts working, try doubling it. If it still works, double it again. Once it stops working, try a value in the middle between the last value that worked and the last value that didn't. If 8192 doesn't work, divide it by 2 and try the same approach. You should arrive to a working value within a few iterations. Keep in mind that you need to restart SteamVR every time you make a change to this file. You don't really need to get it too precise down to a byte, but generally speaking, the larger this number is, the better. 65507 is the absolute maximum supported.
+* Try reducing the DatagramSize value to some smaller number. Try to find the largest that works well with your router. Usually 1472 is a "magic" size that works, but better performance can be achieved with higher numbers like 8192. If it starts working, try doubling it. If it still works, double it again. Once it stops working, try a value in the middle between the last value that worked and the last value that didn't. 65507 is the absolute maximum supported.
 
 ### Image judder during linear (side-to-side, up-down and forward-backwards) movements only
 It's not a bug, it's a feature :) This is an unfortunate artifact of streaming over the network with varying latency that cannot be compensated on the headset. On the bright side, unlike with rotational motion, linear motion judder does not cause nausea.
